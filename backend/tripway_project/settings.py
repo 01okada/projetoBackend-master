@@ -43,7 +43,7 @@ MIDDLEWARE = [
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 
-ROOT_URLCONF = "meu_projeto.urls"
+ROOT_URLCONF = "tripway_project.urls"
 
 TEMPLATES = [
     {
@@ -61,7 +61,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = "meu_projeto.wsgi.application"
+WSGI_APPLICATION = "tripway_project/.wsgi.application"
 
 DATABASES = {
     "default": {
