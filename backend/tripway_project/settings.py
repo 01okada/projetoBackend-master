@@ -70,7 +70,7 @@ DATABASES = {
         'USER': 'projeto_backend',     # Seu usuário do PostgreSQL
         'PASSWORD': '99', # Sua senha do PostgreSQL
         'HOST': 'localhost',        # Ou o IP do seu servidor PostgreSQL
-        'PORT': '5432',             # Porta padrão do PostgreSQL
+        'PORT': '5433',             # Porta padrão do PostgreSQL
     }
 }
 
