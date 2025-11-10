@@ -61,7 +61,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = "tripway_project/.wsgi.application"
+WSGI_APPLICATION = "tripway_project.wsgi.application"
 
 DATABASES = {
     "default": {
